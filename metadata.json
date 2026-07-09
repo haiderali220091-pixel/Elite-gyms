@@ -1,0 +1,6 @@
+{
+  "name": "Elite Fitness Club",
+  "description": "A modern, premium, one-page gym website for a fictional luxury fitness brand, featuring interactive membership plans, a BMI calculator, personal trainer bios, and a local booking management system.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
